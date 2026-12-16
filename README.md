@@ -1,6 +1,6 @@
 # Nurmukhammed Duisekeyev
 
-**Lead Software Engineer | Frontend Architecture | AI & Cloud | Technical Leadership**
+**Lead Software Engineer | Fullstack Architecture | AI & Cloud | Technical Leadership**
 
 Hi, I'm Nur. I have 10+ years of experience building web applications. My work spans frontend architecture, AI-powered applications, and cloud platforms, with an emphasis on maintainable systems and developer experience.
 
